@@ -1,0 +1,857 @@
+{
+ "target_fpr": 0.1,
+ "main": [
+  {
+   "method": "padim",
+   "shift": "none",
+   "setting": "k=0 native",
+   "recall_mean": 0.6675648665309248,
+   "recall_std": null,
+   "fpr_mean": 0.12436145251930572,
+   "fpr_std": null,
+   "image_auroc_mean": 0.901678848231918,
+   "image_auroc_std": null
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "setting": "k=0 fusion",
+   "recall_mean": 0.6723376235219397,
+   "recall_std": null,
+   "fpr_mean": 0.3179100323036929,
+   "fpr_std": null,
+   "image_auroc_mean": 0.9212682403729562,
+   "image_auroc_std": null
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "setting": "k=5",
+   "recall_mean": 0.7542604561672239,
+   "recall_std": 0.0307774378150688,
+   "fpr_mean": 0.32156856888905877,
+   "fpr_std": 0.006952289177433775,
+   "image_auroc_mean": 0.9251096370937258,
+   "image_auroc_std": 0.0007676364706766938
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "setting": "k=10",
+   "recall_mean": 0.731474277548428,
+   "recall_std": 0.011273392366426648,
+   "fpr_mean": 0.31912954449881487,
+   "fpr_std": 0.005101585527646806,
+   "image_auroc_mean": 0.925820083305841,
+   "image_auroc_std": 0.0005921950303433987
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "setting": "k=20",
+   "recall_mean": 0.7236207105897297,
+   "recall_std": 0.00976757908900787,
+   "fpr_mean": 0.3203490566939368,
+   "fpr_std": 0.0033397716921046744,
+   "image_auroc_mean": 0.925569851601747,
+   "image_auroc_std": 0.0005321428680925282
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "setting": "k=0 native",
+   "recall_mean": 0.698407991332449,
+   "recall_std": null,
+   "fpr_mean": 0.15720214657083872,
+   "fpr_std": null,
+   "image_auroc_mean": 0.8911256329948845,
+   "image_auroc_std": null
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "setting": "k=0 fusion",
+   "recall_mean": 0.7325306353090617,
+   "recall_std": null,
+   "fpr_mean": 0.3065457986084563,
+   "fpr_std": null,
+   "image_auroc_mean": 0.8990611603186613,
+   "image_auroc_std": null
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "setting": "k=5",
+   "recall_mean": 0.7854283806250351,
+   "recall_std": 0.0046760809074543955,
+   "fpr_mean": 0.3075401167902745,
+   "fpr_std": 0.0062241199716496255,
+   "image_auroc_mean": 0.9031354000259759,
+   "image_auroc_std": 0.0015433109434651062
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "setting": "k=10",
+   "recall_mean": 0.7740438140959782,
+   "recall_std": 0.003568193581116672,
+   "fpr_mean": 0.3037048895175472,
+   "fpr_std": 0.0068491837791143295,
+   "image_auroc_mean": 0.9047184791501494,
+   "image_auroc_std": 0.0006697598489791501
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "setting": "k=20",
+   "recall_mean": 0.7764890348009639,
+   "recall_std": 0.007145820067854398,
+   "fpr_mean": 0.30526738951754717,
+   "fpr_std": 0.005081972676135912,
+   "image_auroc_mean": 0.9050106340615077,
+   "image_auroc_std": 0.0004570537530454127
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "setting": "k=0 native",
+   "recall_mean": 0.9451413147030803,
+   "recall_std": null,
+   "fpr_mean": 0.9118350504625736,
+   "fpr_std": null,
+   "image_auroc_mean": 0.6455497732582135,
+   "image_auroc_std": null
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "setting": "k=0 fusion",
+   "recall_mean": 0.9632819942838996,
+   "recall_std": null,
+   "fpr_mean": 0.9626787216148024,
+   "fpr_std": null,
+   "image_auroc_mean": 0.6390134146291832,
+   "image_auroc_std": null
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "setting": "k=5",
+   "recall_mean": 0.9643537630993967,
+   "recall_std": 0.006780611055309567,
+   "fpr_mean": 0.9785323801513878,
+   "fpr_std": 0.0033397716921046644,
+   "image_auroc_mean": 0.6384048883542921,
+   "image_auroc_std": 0.00257891146418477
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "setting": "k=10",
+   "recall_mean": 0.9664814226738647,
+   "recall_std": 0.003467660853831256,
+   "fpr_mean": 0.9773128679562658,
+   "fpr_std": 0.0033397716921046614,
+   "image_auroc_mean": 0.6398822749803924,
+   "image_auroc_std": 0.0005938116452932637
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "setting": "k=20",
+   "recall_mean": 0.9670133375674818,
+   "recall_std": 0.001880603141453603,
+   "fpr_mean": 0.9797518923465096,
+   "fpr_std": 0.0027269121676826605,
+   "image_auroc_mean": 0.6399116344584259,
+   "image_auroc_std": 0.00027946276974661125
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "setting": "k=0 native",
+   "recall_mean": 0.9856852315394242,
+   "recall_std": null,
+   "fpr_mean": 0.29775188278920406,
+   "fpr_std": null,
+   "image_auroc_mean": 0.9897156594571146,
+   "image_auroc_std": null
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "setting": "k=0 fusion",
+   "recall_mean": 0.9750469336670838,
+   "recall_std": null,
+   "fpr_mean": 0.36818564110405994,
+   "fpr_std": null,
+   "image_auroc_mean": 0.9873363735114188,
+   "image_auroc_std": null
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "setting": "k=5",
+   "recall_mean": 0.9814299123904882,
+   "recall_std": 0.0023787957207444263,
+   "fpr_mean": 0.36275900298187935,
+   "fpr_std": 0.004154133206850211,
+   "image_auroc_mean": 0.9893755749496022,
+   "image_auroc_std": 0.0005536607470967961
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "setting": "k=10",
+   "recall_mean": 0.9819618272841051,
+   "recall_std": 0.0023787957207444185,
+   "fpr_mean": 0.3542166832326631,
+   "fpr_std": 0.008920134944587927,
+   "image_auroc_mean": 0.9896574718051504,
+   "image_auroc_std": 0.0009238610410773584
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "setting": "k=20",
+   "recall_mean": 0.9835575719649562,
+   "recall_std": 0.0011893978603722132,
+   "fpr_mean": 0.34462688278920406,
+   "fpr_std": 0.0,
+   "image_auroc_mean": 0.9902818581874964,
+   "image_auroc_std": 0.0004368100651811956
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "setting": "k=0 native",
+   "recall_mean": 0.9936090822483328,
+   "recall_std": null,
+   "fpr_mean": 0.5180848115299335,
+   "fpr_std": null,
+   "image_auroc_mean": 0.9482585308495899,
+   "image_auroc_std": null
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "setting": "k=0 fusion",
+   "recall_mean": 0.9946808510638299,
+   "recall_std": null,
+   "fpr_mean": 0.575269157619084,
+   "fpr_std": null,
+   "image_auroc_mean": 0.9320858030231305,
+   "image_auroc_std": null
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "setting": "k=5",
+   "recall_mean": 0.9941489361702128,
+   "recall_std": 0.001189397860372265,
+   "fpr_mean": 0.5789869494991973,
+   "fpr_std": 0.016680459686102208,
+   "image_auroc_mean": 0.9387480102628091,
+   "image_auroc_std": 0.004900094381079138
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "setting": "k=10",
+   "recall_mean": 0.9946808510638299,
+   "recall_std": 0.0,
+   "fpr_mean": 0.5743975313479623,
+   "fpr_std": 0.0052774304420132164,
+   "image_auroc_mean": 0.9386520546101453,
+   "image_auroc_std": 0.004198810484733198
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "setting": "k=20",
+   "recall_mean": 0.9952127659574469,
+   "recall_std": 0.0011893978603722054,
+   "fpr_mean": 0.568231157772001,
+   "fpr_std": 0.006224119971649642,
+   "image_auroc_mean": 0.9415544237969169,
+   "image_auroc_std": 0.0012443568044191687
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "setting": "k=0 native",
+   "recall_mean": 1.0,
+   "recall_std": null,
+   "fpr_mean": 0.9723507148864592,
+   "fpr_std": null,
+   "image_auroc_mean": 0.7464421395747511,
+   "image_auroc_std": null
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "setting": "k=0 fusion",
+   "recall_mean": 1.0,
+   "recall_std": null,
+   "fpr_mean": 0.9723507148864592,
+   "fpr_std": null,
+   "image_auroc_mean": 0.7812471220674411,
+   "image_auroc_std": null
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "setting": "k=5",
+   "recall_mean": 1.0,
+   "recall_std": 0.0,
+   "fpr_mean": 0.984924306139613,
+   "fpr_std": 0.007508398358508255,
+   "image_auroc_mean": 0.7739306498502595,
+   "image_auroc_std": 0.005554221055691604
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "setting": "k=10",
+   "recall_mean": 1.0,
+   "recall_std": 0.0,
+   "fpr_mean": 0.9871530698065601,
+   "fpr_std": 0.0033397716921046614,
+   "image_auroc_mean": 0.7689747854404084,
+   "image_auroc_std": 0.00466014673717468
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "setting": "k=20",
+   "recall_mean": 1.0,
+   "recall_std": 0.0,
+   "fpr_mean": 0.9834945332211943,
+   "fpr_std": 0.0,
+   "image_auroc_mean": 0.7668902295588038,
+   "image_auroc_std": 0.0017877106885866335
+  }
+ ],
+ "gain_per_category": [
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "category": "cable",
+   "k=5": 0.28656716417910455,
+   "k=10": 0.28358208955223885,
+   "k=20": 0.28059701492537314,
+   "k=0 fusion": 0.23880597014925375
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "category": "leather",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "category": "metal_nut",
+   "k=5": 0.014705882352941346,
+   "k=10": 0.014705882352941346,
+   "k=20": 0.014705882352941346,
+   "k=0 fusion": 0.014705882352941346
+  },
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "category": "screw",
+   "k=5": 0.04680851063829794,
+   "k=10": 0.004255319148936232,
+   "k=20": 0.017021276595744705,
+   "k=0 fusion": -0.11702127659574457
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "category": "cable",
+   "k=5": 0.16417910447761197,
+   "k=10": 0.17910447761194037,
+   "k=20": 0.17910447761194037,
+   "k=0 fusion": 0.14925373134328357
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "category": "leather",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "category": "metal_nut",
+   "k=5": 0.02941176470588236,
+   "k=10": 0.038235294117647145,
+   "k=20": 0.032352941176470584,
+   "k=0 fusion": 0.02941176470588236
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "category": "screw",
+   "k=5": 0.15319148936170218,
+   "k=10": 0.03829787234042559,
+   "k=20": 0.012765957446808585,
+   "k=0 fusion": -0.1595744680851064
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "category": "cable",
+   "k=5": 0.11940298507462688,
+   "k=10": 0.11940298507462688,
+   "k=20": 0.11940298507462688,
+   "k=0 fusion": 0.10447761194029848
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "category": "leather",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "category": "metal_nut",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "category": "screw",
+   "k=5": -0.04255319148936165,
+   "k=10": -0.0340425531914893,
+   "k=20": -0.031914893617021156,
+   "k=0 fusion": -0.03191489361702127
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "category": "cable",
+   "k=5": 0.014925373134328401,
+   "k=10": 0.014925373134328401,
+   "k=20": 0.014925373134328401,
+   "k=0 fusion": 0.014925373134328401
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "category": "leather",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "category": "metal_nut",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "category": "screw",
+   "k=5": -0.012765957446808418,
+   "k=10": -0.010638297872340385,
+   "k=20": -0.008510638297872242,
+   "k=0 fusion": -0.010638297872340385
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "category": "cable",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "category": "leather",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "category": "metal_nut",
+   "k=5": -1.1102230246251565e-16,
+   "k=10": -1.1102230246251565e-16,
+   "k=20": -1.1102230246251565e-16,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "category": "screw",
+   "k=5": -0.017021276595744594,
+   "k=10": -0.014893617021276562,
+   "k=20": -0.008510638297872353,
+   "k=0 fusion": -0.042553191489361764
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "category": "cable",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "category": "leather",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "category": "metal_nut",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "category": "screw",
+   "k=5": 0.0,
+   "k=10": 0.0,
+   "k=20": 0.0,
+   "k=0 fusion": 0.0
+  }
+ ],
+ "reproduction": [
+  {
+   "method": "patchcore",
+   "category": "metal_nut",
+   "n_train": 220,
+   "n_test": 115,
+   "image_auroc": 99.90224828934508,
+   "pixel_auroc": 98.56665090420428,
+   "pro": 93.2724168010326,
+   "published_image_auroc": 100.0,
+   "fit_seconds": 26.92615282999997,
+   "ms_per_image": 34.13348588695676,
+   "delta_vs_published": -0.0977517106549328
+  },
+  {
+   "method": "patchcore",
+   "category": "screw",
+   "n_train": 320,
+   "n_test": 160,
+   "image_auroc": 98.36031973765115,
+   "pixel_auroc": 99.31961624556044,
+   "pro": 95.44050051531572,
+   "published_image_auroc": 97.0,
+   "fit_seconds": 51.802133509999976,
+   "ms_per_image": 43.4707772562497,
+   "delta_vs_published": 1.360319737651153
+  },
+  {
+   "method": "patchcore",
+   "category": "cable",
+   "n_train": 224,
+   "n_test": 150,
+   "image_auroc": 99.36281859070463,
+   "pixel_auroc": 98.54327093710025,
+   "pro": 93.63552507355134,
+   "published_image_auroc": 99.4,
+   "fit_seconds": 34.178159781999966,
+   "ms_per_image": 53.58582433999951,
+   "delta_vs_published": -0.0371814092953712
+  },
+  {
+   "method": "patchcore",
+   "category": "leather",
+   "n_train": 245,
+   "n_test": 124,
+   "image_auroc": 100.0,
+   "pixel_auroc": 99.26776401742691,
+   "pro": 96.88177262593162,
+   "published_image_auroc": 100.0,
+   "fit_seconds": 38.24781666400008,
+   "ms_per_image": 52.06667262096733,
+   "delta_vs_published": 0.0
+  },
+  {
+   "method": "padim",
+   "category": "metal_nut",
+   "n_train": 220,
+   "n_test": 115,
+   "image_auroc": 95.60117302052788,
+   "pixel_auroc": 96.7279971213096,
+   "pro": 90.62406623717472,
+   "published_image_auroc": null,
+   "fit_seconds": 112.85298415600003,
+   "ms_per_image": 25.784232304348457,
+   "delta_vs_published": null
+  },
+  {
+   "method": "padim",
+   "category": "screw",
+   "n_train": 320,
+   "n_test": 160,
+   "image_auroc": 88.17380610780899,
+   "pixel_auroc": 98.45344614275614,
+   "pro": 92.55503137210216,
+   "published_image_auroc": null,
+   "fit_seconds": 125.87270336500012,
+   "ms_per_image": 31.056117499998948,
+   "delta_vs_published": null
+  },
+  {
+   "method": "padim",
+   "category": "cable",
+   "n_train": 224,
+   "n_test": 150,
+   "image_auroc": 87.06896551724137,
+   "pixel_auroc": 96.65335685567533,
+   "pro": 88.93579997961109,
+   "published_image_auroc": null,
+   "fit_seconds": 116.72684373700008,
+   "ms_per_image": 57.43293273333317,
+   "delta_vs_published": null
+  },
+  {
+   "method": "padim",
+   "category": "leather",
+   "n_train": 245,
+   "n_test": 124,
+   "image_auroc": 99.96603260869566,
+   "pixel_auroc": 98.9385786603821,
+   "pro": 96.94213724386223,
+   "published_image_auroc": null,
+   "fit_seconds": 117.20769873199993,
+   "ms_per_image": 41.8421679758067,
+   "delta_vs_published": null
+  },
+  {
+   "method": "fastflow",
+   "category": "metal_nut",
+   "n_train": 220,
+   "n_test": 115,
+   "image_auroc": 95.25904203323556,
+   "pixel_auroc": 91.83263514559404,
+   "pro": 67.014663883644,
+   "published_image_auroc": 100.0,
+   "fit_seconds": 2296.932139515,
+   "ms_per_image": 43.87744238260696,
+   "delta_vs_published": -4.740957966764427
+  },
+  {
+   "method": "fastflow",
+   "category": "screw",
+   "n_train": 320,
+   "n_test": 160,
+   "image_auroc": 76.12215617954499,
+   "pixel_auroc": 95.75018035600226,
+   "pro": 81.27056715621863,
+   "published_image_auroc": 97.8,
+   "fit_seconds": 3141.2760476050003,
+   "ms_per_image": 35.61565929375092,
+   "delta_vs_published": -21.67784382045501
+  },
+  {
+   "method": "fastflow",
+   "category": "cable",
+   "n_train": 224,
+   "n_test": 150,
+   "image_auroc": 85.34482758620689,
+   "pixel_auroc": 92.26163957657928,
+   "pro": 71.50970252052448,
+   "published_image_auroc": 100.0,
+   "fit_seconds": 2908.409056951,
+   "ms_per_image": 56.78957293333952,
+   "delta_vs_published": -14.65517241379311
+  },
+  {
+   "method": "fastflow",
+   "category": "leather",
+   "n_train": 245,
+   "n_test": 124,
+   "image_auroc": 100.0,
+   "pixel_auroc": 99.45185321938769,
+   "pro": 98.5338835881644,
+   "published_image_auroc": 100.0,
+   "fit_seconds": 2903.778707346999,
+   "ms_per_image": 57.82751916935482,
+   "delta_vs_published": 0.0
+  }
+ ],
+ "compute_cost": [
+  {
+   "method": "patchcore",
+   "category": "metal_nut",
+   "fit_seconds": 16.108144121000805,
+   "ms_per_image": 29.990261255544382
+  },
+  {
+   "method": "patchcore",
+   "category": "screw",
+   "fit_seconds": 27.73918983799922,
+   "ms_per_image": 29.4889029259206
+  },
+  {
+   "method": "patchcore",
+   "category": "cable",
+   "fit_seconds": 18.582375375999614,
+   "ms_per_image": 47.54854054399766
+  },
+  {
+   "method": "patchcore",
+   "category": "leather",
+   "fit_seconds": 20.09046585100077,
+   "ms_per_image": 52.04270149496175
+  },
+  {
+   "method": "padim",
+   "category": "metal_nut",
+   "fit_seconds": 98.85812676000025,
+   "ms_per_image": 26.00253135555653
+  },
+  {
+   "method": "padim",
+   "category": "screw",
+   "fit_seconds": 109.7895127489992,
+   "ms_per_image": 25.29057577037882
+  },
+  {
+   "method": "padim",
+   "category": "cable",
+   "fit_seconds": 106.0604901429997,
+   "ms_per_image": 45.30203744000755
+  },
+  {
+   "method": "padim",
+   "category": "leather",
+   "fit_seconds": 105.61671129299975,
+   "ms_per_image": 46.399736919178245
+  }
+ ],
+ "summary_pixel": [
+  {
+   "method": "padim",
+   "shift": "lighting",
+   "pixel_auroc": 0.96491654124824,
+   "pro": 0.8792971498397575
+  },
+  {
+   "method": "padim",
+   "shift": "none",
+   "pixel_auroc": 0.9765456811632424,
+   "pro": 0.9228324241113756
+  },
+  {
+   "method": "padim",
+   "shift": "viewpoint",
+   "pixel_auroc": 0.8875128082054822,
+   "pro": 0.685977973987429
+  },
+  {
+   "method": "patchcore",
+   "shift": "lighting",
+   "pixel_auroc": 0.957268208492894,
+   "pro": 0.8319660360043183
+  },
+  {
+   "method": "patchcore",
+   "shift": "none",
+   "pixel_auroc": 0.9895029658749348,
+   "pro": 0.9491865418531024
+  },
+  {
+   "method": "patchcore",
+   "shift": "viewpoint",
+   "pixel_auroc": 0.9706993647209868,
+   "pro": 0.8754811079416507
+  }
+ ],
+ "summary_novel_type": [
+  {
+   "method": "padim",
+   "mode": "fewshot",
+   "k": 5,
+   "recall": 0.701624305659628,
+   "fpr": 0.2960415595089977
+  },
+  {
+   "method": "padim",
+   "mode": "fewshot",
+   "k": 10,
+   "recall": 0.686081661169615,
+   "fpr": 0.2946844221131723
+  },
+  {
+   "method": "padim",
+   "mode": "fewshot",
+   "k": 20,
+   "recall": 0.6878815039137302,
+   "fpr": 0.2955411042337126
+  },
+  {
+   "method": "padim",
+   "mode": "native",
+   "k": 0,
+   "recall": 0.6275233487624425,
+   "fpr": 0.1165468890101411
+  },
+  {
+   "method": "patchcore",
+   "mode": "fewshot",
+   "k": 5,
+   "recall": 0.9845404509491196,
+   "fpr": 0.3434103246703598
+  },
+  {
+   "method": "patchcore",
+   "mode": "fewshot",
+   "k": 10,
+   "recall": 0.9835303499390188,
+   "fpr": 0.3366715553732909
+  },
+  {
+   "method": "patchcore",
+   "mode": "fewshot",
+   "k": 20,
+   "recall": 0.9849657566375832,
+   "fpr": 0.3300398278989914
+  },
+  {
+   "method": "patchcore",
+   "mode": "native",
+   "k": 0,
+   "recall": 0.987358101135191,
+   "fpr": 0.287426191535355
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+category,method,k,tau_review,tau_fail,tau_valid,fit_seconds_cpu
+metal_nut,patchcore,10,-0.896,0.394,True,61.2
+screw,patchcore,10,-0.294,2.424,True,77.3
+cable,patchcore,10,-2.596,-1.807,True,45.1
+leather,patchcore,10,-6.03,-5.859,True,52.9

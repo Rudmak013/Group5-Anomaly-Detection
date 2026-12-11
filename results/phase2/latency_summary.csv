@@ -1,0 +1,6 @@
+category,latency_median_ms,latency_p95_ms,n_images
+metal_nut,51.6,52.5,20
+screw,62.2,63.0,20
+cable,62.7,76.9,20
+leather,64.5,70.1,20
+all,62.0,70.0,80

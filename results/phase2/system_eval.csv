@@ -1,0 +1,41 @@
+category,shift,system,image_auroc,recall,fpr,precision,f1,tp,fn,fp,tn
+metal_nut,none,B0 pixel rule,0.27808,0.07353,0.18182,0.55556,0.12987,5,63,4,18
+metal_nut,none,B1 detector k=0,0.99666,0.98529,0.04545,0.98529,0.98529,67,1,1,21
+metal_nut,none,A1 detector + fusion (k=0),0.99733,0.98529,0.09091,0.97101,0.9781,67,1,2,20
+metal_nut,none,S full system (k=10),0.99866,0.98529,0.04545,0.98529,0.98529,67,1,1,21
+metal_nut,lighting,B1 detector k=0,0.99599,1.0,0.13636,0.95775,0.97842,68,0,3,19
+metal_nut,lighting,A1 detector + fusion (k=0),0.99733,1.0,0.13636,0.95775,0.97842,68,0,3,19
+metal_nut,lighting,S full system (k=10),0.99733,1.0,0.09091,0.97143,0.98551,68,0,2,20
+metal_nut,viewpoint,B1 detector k=0,0.63904,1.0,1.0,0.75556,0.86076,68,0,22,0
+metal_nut,viewpoint,A1 detector + fusion (k=0),0.71791,1.0,1.0,0.75556,0.86076,68,0,22,0
+metal_nut,viewpoint,S full system (k=10),0.67246,1.0,1.0,0.75556,0.86076,68,0,22,0
+screw,none,B0 pixel rule,0.1814,0.0319,0.2195,0.25,0.0566,3,91,9,32
+screw,none,B1 detector k=0,0.9728,0.9574,0.1951,0.9184,0.9375,90,4,8,33
+screw,none,A1 detector + fusion (k=0),0.9546,0.9149,0.2439,0.8958,0.9053,86,8,10,31
+screw,none,S full system (k=10),0.9619,0.9362,0.2195,0.9072,0.9215,88,6,9,32
+screw,lighting,B1 detector k=0,0.8614,0.9894,0.561,0.8017,0.8857,93,1,23,18
+screw,lighting,A1 detector + fusion (k=0),0.7963,0.9787,0.6098,0.7863,0.872,92,2,25,16
+screw,lighting,S full system (k=10),0.8168,0.9787,0.6098,0.7863,0.872,92,2,25,16
+screw,viewpoint,B1 detector k=0,0.6316,1.0,0.9756,0.7015,0.8246,94,0,40,1
+screw,viewpoint,A1 detector + fusion (k=0),0.6235,1.0,0.9756,0.7015,0.8246,94,0,40,1
+screw,viewpoint,S full system (k=10),0.6277,1.0,0.9756,0.7015,0.8246,94,0,40,1
+cable,none,B0 pixel rule,0.5813,0.0597,0.0345,0.6667,0.1096,4,63,2,56
+cable,none,B1 detector k=0,0.9894,1.0,0.1379,0.8933,0.9437,67,0,8,50
+cable,none,A1 detector + fusion (k=0),0.9974,1.0,0.1379,0.8933,0.9437,67,0,8,50
+cable,none,S full system (k=10),0.9967,1.0,0.1379,0.8933,0.9437,67,0,8,50
+cable,lighting,B1 detector k=0,0.9375,0.9851,0.5,0.6947,0.8148,66,1,29,29
+cable,lighting,A1 detector + fusion (k=0),0.9403,1.0,0.5862,0.6634,0.7976,67,0,34,24
+cable,lighting,S full system (k=10),0.9367,1.0,0.6034,0.6569,0.7929,67,0,35,23
+cable,viewpoint,B1 detector k=0,0.738,1.0,0.9138,0.5583,0.7166,67,0,53,5
+cable,viewpoint,A1 detector + fusion (k=0),0.8008,1.0,0.9138,0.5583,0.7166,67,0,53,5
+cable,viewpoint,S full system (k=10),0.7946,1.0,0.9828,0.5403,0.7016,67,0,57,1
+leather,none,B0 pixel rule,0.7584,0.8507,0.9063,0.6628,0.7451,57,10,29,3
+leather,none,B1 detector k=0,1.0,1.0,0.8125,0.7204,0.8375,67,0,26,6
+leather,none,A1 detector + fusion (k=0),1.0,1.0,1.0,0.6768,0.8072,67,0,32,0
+leather,none,S full system (k=10),1.0,1.0,1.0,0.6768,0.8072,67,0,32,0
+leather,lighting,B1 detector k=0,0.9981,1.0,0.875,0.7053,0.8272,67,0,28,4
+leather,lighting,A1 detector + fusion (k=0),0.9944,1.0,0.9688,0.6837,0.8121,67,0,31,1
+leather,lighting,S full system (k=10),0.9972,1.0,0.9688,0.6837,0.8121,67,0,31,1
+leather,viewpoint,B1 detector k=0,0.9771,1.0,1.0,0.6768,0.8072,67,0,32,0
+leather,viewpoint,A1 detector + fusion (k=0),0.9827,1.0,1.0,0.6768,0.8072,67,0,32,0
+leather,viewpoint,S full system (k=10),0.9827,1.0,1.0,0.6768,0.8072,67,0,32,0

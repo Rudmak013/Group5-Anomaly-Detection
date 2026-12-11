@@ -1,0 +1,445 @@
+{
+ "methods_run_extension": [
+  "padim",
+  "patchcore"
+ ],
+ "reproduction": {
+  "fastflow": {
+   "ours": [
+    95.3,
+    76.1,
+    85.3,
+    100.0
+   ],
+   "paper": [
+    100.0,
+    97.8,
+    100.0,
+    100.0
+   ],
+   "pixel_auroc": 94.8,
+   "pro": 79.6,
+   "mean_image_auroc": 89.2,
+   "fit_s": 2813.0,
+   "ms": 49.0
+  },
+  "padim": {
+   "ours": [
+    95.6,
+    88.2,
+    87.1,
+    100.0
+   ],
+   "paper": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "pixel_auroc": 97.7,
+   "pro": 92.3,
+   "mean_image_auroc": 92.7,
+   "fit_s": 118.0,
+   "ms": 39.0
+  },
+  "patchcore": {
+   "ours": [
+    99.9,
+    98.4,
+    99.4,
+    100.0
+   ],
+   "paper": [
+    100.0,
+    97.0,
+    99.4,
+    100.0
+   ],
+   "pixel_auroc": 98.9,
+   "pro": 94.8,
+   "mean_image_auroc": 99.4,
+   "fit_s": 38.0,
+   "ms": 46.0
+  }
+ },
+ "comparative": {
+  "padim": {
+   "auroc_none": 90.2,
+   "auroc_light": 89.1,
+   "auroc_view": 64.6,
+   "pro_none": 92.3,
+   "pro_light": 87.9,
+   "pro_view": 68.6,
+   "pix_none": 97.7,
+   "recall": 66.8,
+   "fpr": 12.4,
+   "fpr_light": 15.7,
+   "fpr_view": 91.2,
+   "ms": 36.0,
+   "fit_s": 105.0,
+   "fpr_by_cat": {
+    "metal_nut": 18.2,
+    "screw": 7.3,
+    "cable": 8.6,
+    "leather": 15.6
+   },
+   "auroc_by_cat": {
+    "metal_nut": 94.9,
+    "screw": 81.6,
+    "cable": 84.1,
+    "leather": 100.0
+   }
+  },
+  "patchcore": {
+   "auroc_none": 99.0,
+   "auroc_light": 94.8,
+   "auroc_view": 74.6,
+   "pro_none": 94.9,
+   "pro_light": 83.2,
+   "pro_view": 87.5,
+   "pix_none": 99.0,
+   "recall": 98.6,
+   "fpr": 29.8,
+   "fpr_light": 51.8,
+   "fpr_view": 97.2,
+   "ms": 40.0,
+   "fit_s": 21.0,
+   "fpr_by_cat": {
+    "metal_nut": 4.5,
+    "screw": 19.5,
+    "cable": 13.8,
+    "leather": 81.2
+   },
+   "auroc_by_cat": {
+    "metal_nut": 99.7,
+    "screw": 97.3,
+    "cable": 98.9,
+    "leather": 100.0
+   }
+  }
+ },
+ "extension": {
+  "padim": [
+   {
+    "setting": "k=0 native",
+    "recall3": 55.7,
+    "recall3_sd": 0.0,
+    "fpr3": 11.4,
+    "auroc4": 90.2,
+    "auroc3": 86.9,
+    "leather_fpr": 15.6,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=0 fusion",
+    "recall3": 56.3,
+    "recall3_sd": 0.0,
+    "fpr3": 10.1,
+    "auroc4": 92.1,
+    "auroc3": 89.5,
+    "leather_fpr": 96.9,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=5",
+    "recall3": 67.2,
+    "recall3_sd": 3.7,
+    "fpr3": 10.6,
+    "auroc4": 92.5,
+    "auroc3": 90.0,
+    "leather_fpr": 96.9,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=10",
+    "recall3": 64.2,
+    "recall3_sd": 1.3,
+    "fpr3": 10.3,
+    "auroc4": 92.6,
+    "auroc3": 90.1,
+    "leather_fpr": 96.9,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=20",
+    "recall3": 63.1,
+    "recall3_sd": 1.2,
+    "fpr3": 10.4,
+    "auroc4": 92.6,
+    "auroc3": 90.1,
+    "leather_fpr": 96.9,
+    "leather_auroc": 100.0
+   }
+  ],
+  "padim_bycat": {
+   "metal_nut": {
+    "k=0 native": {
+     "recall": 91.2,
+     "fpr": 18.2
+    },
+    "k=0 fusion": {
+     "recall": 94.1,
+     "fpr": 13.6
+    },
+    "k=5": {
+     "recall": 94.1,
+     "fpr": 13.6
+    },
+    "k=10": {
+     "recall": 95.0,
+     "fpr": 13.6
+    },
+    "k=20": {
+     "recall": 94.4,
+     "fpr": 13.6
+    }
+   },
+   "screw": {
+    "k=0 native": {
+     "recall": 26.6,
+     "fpr": 7.3
+    },
+    "k=0 fusion": {
+     "recall": 10.6,
+     "fpr": 9.8
+    },
+    "k=5": {
+     "recall": 41.9,
+     "fpr": 11.2
+    },
+    "k=10": {
+     "recall": 30.4,
+     "fpr": 10.2
+    },
+    "k=20": {
+     "recall": 27.9,
+     "fpr": 10.7
+    }
+   },
+   "cable": {
+    "k=0 native": {
+     "recall": 49.3,
+     "fpr": 8.6
+    },
+    "k=0 fusion": {
+     "recall": 64.2,
+     "fpr": 6.9
+    },
+    "k=5": {
+     "recall": 65.7,
+     "fpr": 6.9
+    },
+    "k=10": {
+     "recall": 67.2,
+     "fpr": 6.9
+    },
+    "k=20": {
+     "recall": 67.2,
+     "fpr": 6.9
+    }
+   },
+   "leather": {
+    "k=0 native": {
+     "recall": 100.0,
+     "fpr": 15.6
+    },
+    "k=0 fusion": {
+     "recall": 100.0,
+     "fpr": 96.9
+    },
+    "k=5": {
+     "recall": 100.0,
+     "fpr": 96.9
+    },
+    "k=10": {
+     "recall": 100.0,
+     "fpr": 96.9
+    },
+    "k=20": {
+     "recall": 100.0,
+     "fpr": 96.9
+    }
+   }
+  },
+  "patchcore": [
+   {
+    "setting": "k=0 native",
+    "recall3": 98.1,
+    "recall3_sd": 0.0,
+    "fpr3": 12.6,
+    "auroc4": 99.0,
+    "auroc3": 98.6,
+    "leather_fpr": 81.2,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=0 fusion",
+    "recall3": 96.7,
+    "recall3_sd": 0.0,
+    "fpr3": 15.8,
+    "auroc4": 98.7,
+    "auroc3": 98.3,
+    "leather_fpr": 100.0,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=5",
+    "recall3": 97.5,
+    "recall3_sd": 0.3,
+    "fpr3": 15.0,
+    "auroc4": 98.9,
+    "auroc3": 98.6,
+    "leather_fpr": 100.0,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=10",
+    "recall3": 97.6,
+    "recall3_sd": 0.3,
+    "fpr3": 13.9,
+    "auroc4": 99.0,
+    "auroc3": 98.6,
+    "leather_fpr": 100.0,
+    "leather_auroc": 100.0
+   },
+   {
+    "setting": "k=20",
+    "recall3": 97.8,
+    "recall3_sd": 0.1,
+    "fpr3": 12.6,
+    "auroc4": 99.0,
+    "auroc3": 98.7,
+    "leather_fpr": 100.0,
+    "leather_auroc": 100.0
+   }
+  ],
+  "patchcore_bycat": {
+   "metal_nut": {
+    "k=0 native": {
+     "recall": 98.5,
+     "fpr": 4.5
+    },
+    "k=0 fusion": {
+     "recall": 98.5,
+     "fpr": 9.1
+    },
+    "k=5": {
+     "recall": 98.5,
+     "fpr": 8.2
+    },
+    "k=10": {
+     "recall": 98.5,
+     "fpr": 5.5
+    },
+    "k=20": {
+     "recall": 98.5,
+     "fpr": 4.5
+    }
+   },
+   "screw": {
+    "k=0 native": {
+     "recall": 95.7,
+     "fpr": 19.5
+    },
+    "k=0 fusion": {
+     "recall": 91.5,
+     "fpr": 24.4
+    },
+    "k=5": {
+     "recall": 94.0,
+     "fpr": 22.4
+    },
+    "k=10": {
+     "recall": 94.3,
+     "fpr": 22.4
+    },
+    "k=20": {
+     "recall": 94.9,
+     "fpr": 19.5
+    }
+   },
+   "cable": {
+    "k=0 native": {
+     "recall": 100.0,
+     "fpr": 13.8
+    },
+    "k=0 fusion": {
+     "recall": 100.0,
+     "fpr": 13.8
+    },
+    "k=5": {
+     "recall": 100.0,
+     "fpr": 14.5
+    },
+    "k=10": {
+     "recall": 100.0,
+     "fpr": 13.8
+    },
+    "k=20": {
+     "recall": 100.0,
+     "fpr": 13.8
+    }
+   },
+   "leather": {
+    "k=0 native": {
+     "recall": 100.0,
+     "fpr": 81.2
+    },
+    "k=0 fusion": {
+     "recall": 100.0,
+     "fpr": 100.0
+    },
+    "k=5": {
+     "recall": 100.0,
+     "fpr": 100.0
+    },
+    "k=10": {
+     "recall": 100.0,
+     "fpr": 100.0
+    },
+    "k=20": {
+     "recall": 100.0,
+     "fpr": 100.0
+    }
+   }
+  }
+ },
+ "novel": {
+  "padim": {
+   "k=0 native": {
+    "recall": 51.8,
+    "fpr": 10.5
+   },
+   "k=5": {
+    "recall": 61.4,
+    "fpr": 9.8
+   },
+   "k=10": {
+    "recall": 59.4,
+    "fpr": 9.6
+   },
+   "k=20": {
+    "recall": 59.6,
+    "fpr": 9.8
+   }
+  },
+  "patchcore": {
+   "k=0 native": {
+    "recall": 98.4,
+    "fpr": 13.3
+   },
+   "k=5": {
+    "recall": 98.0,
+    "fpr": 15.0
+   },
+   "k=10": {
+    "recall": 97.9,
+    "fpr": 14.2
+   },
+   "k=20": {
+    "recall": 98.1,
+    "fpr": 13.3
+   }
+  }
+ }
+}

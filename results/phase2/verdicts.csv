@@ -1,0 +1,9 @@
+category,truth,n,PASS,REVIEW,FAIL
+metal_nut,normal,22,0.9545,0.0,0.0455
+metal_nut,defective,68,0.0147,0.0,0.9853
+screw,normal,41,0.7805,0.1951,0.0244
+screw,defective,94,0.0638,0.3298,0.6064
+cable,normal,58,0.8621,0.0345,0.1034
+cable,defective,67,0.0,0.0149,0.9851
+leather,normal,32,0.0,0.0,1.0
+leather,defective,67,0.0,0.0,1.0

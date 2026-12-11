@@ -1,0 +1,22 @@
+# Tiny configuration for the synthetic smoke test (tests/test_smoke.py). NOT for results.
+data:
+  root: data/synthetic
+  categories: [metal_nut, screw]
+  image_size: 128
+  crop_size: 112
+splits: {dir: results/smoke/splits, seed: 0, normal_fit_frac: 0.6, normal_calfit_frac: 0.2, normal_calthr_frac: 0.2, defect_pool_per_category: 9}
+backbone: {name: resnet18, pretrained: false}
+methods:
+  patchcore: {layers: [layer2, layer3], coreset_ratio: 0.1, coreset_proj_dim: 64, num_neighbors: 3, blur_sigma: 2}
+  padim: {layers: [layer1, layer2, layer3], reduced_dim: 100, cov_eps: 0.01, blur_sigma: 2}
+  fastflow: {layers: [layer1, layer2, layer3], flow_steps: 2, hidden_ratio: 0.5, conv3x3_only: false, clamp: 2.0,
+             epochs: 2, lr: 0.001, weight_decay: 0.00001, batch_size: 8}
+calibration: {stats: [max, top1_mean, top10_mean], C: 1.0, ks: [0, 3, 6], draws: 2}
+threshold: {target_fpr: 0.10, rule: conformal_quantile}
+shift:
+  lighting: {brightness: [0.6, 1.4], contrast: [0.6, 1.4], gamma: [0.7, 1.5]}
+  viewpoint: {rotate_deg: 15, translate_frac: 0.05, scale: [0.9, 1.1]}
+  seed: 123
+system: {method: patchcore, k: 6, review_fpr: 0.10, fail_fpr: 0.05, artifacts_dir: results/smoke/artifacts,
+         audit_log: results/smoke/audit.csv}
+runtime: {results_dir: results/smoke, device: cpu, batch_size: 8, num_workers: 0}

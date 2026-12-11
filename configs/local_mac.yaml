@@ -1,0 +1,75 @@
+# Group 5 - laptop (CPU) configuration, used for the live demo on a MacBook Air (Apple M5, 16 GB).
+# Same method settings as default.yaml; only data scope, output folders and device differ.
+#   export DEFECTAD_CONFIG=configs/local_mac.yaml      (or pass --config configs/local_mac.yaml)
+# Add screw, cable, leather to `categories` once they are downloaded.
+
+data:
+  root: data/mvtec_anomaly_detection      # folder that contains metal_nut/, screw/, cable/, leather/
+  categories: [metal_nut]
+  image_size: 256                         # resize
+  crop_size: 224                          # center crop (PatchCore / PaDiM default protocol)
+
+splits:                                   # see docs/METHOD.md, section 2
+  dir: splits_local                       # frozen split files live here
+  seed: 0                                 # splits are generated ONCE with this seed and frozen in splits/*.json
+  normal_fit_frac: 0.70                   # official train normals -> detector fitting (memory bank / Gaussian / flow)
+  normal_calfit_frac: 0.15                # official train normals -> calibrator fitting (label 0)
+  normal_calthr_frac: 0.15                # official train normals -> threshold selection only
+  defect_pool_per_category: 25            # defective images moved OUT of the official test set into the calibration pool
+
+backbone:
+  name: wide_resnet50_2
+  pretrained: true
+
+methods:
+  patchcore:
+    layers: [layer2, layer3]
+    coreset_ratio: 0.10                   # PatchCore-10%
+    coreset_proj_dim: 128
+    num_neighbors: 9                      # re-weighting neighbourhood (paper eq. 7)
+    blur_sigma: 4
+  padim:
+    layers: [layer1, layer2, layer3]
+    reduced_dim: 550                      # random channel subset, WRN-50 setting of the paper
+    cov_eps: 0.01
+    blur_sigma: 4
+  fastflow:
+    layers: [layer1, layer2, layer3]
+    flow_steps: 8
+    hidden_ratio: 1.0
+    conv3x3_only: false
+    clamp: 2.0
+    epochs: 200                           # paper: 500; 200 fits a free Colab T4 budget (see README)
+    lr: 0.001
+    weight_decay: 0.00001
+    batch_size: 32
+
+calibration:                              # see docs/METHOD.md, section 3
+  stats: [max, top1_mean, top10_mean]
+  C: 1.0                                  # L2 strength of the logistic calibrator (fixed a priori, not tuned on test)
+  ks: [0, 5, 10, 20]
+  draws: 5                                # random draws of the k defects from the pool, seeds 0..4
+
+threshold:                                # see docs/METHOD.md, section 4
+  target_fpr: 0.10                        # pre-registered operating point (alpha)
+  rule: conformal_quantile                # tau = ceil((1-alpha)(n+1))-th smallest normal score on the cal-thr split
+
+shift:                                    # applied to TEST images only (calibration stays in "lab" conditions)
+  lighting: {brightness: [0.6, 1.4], contrast: [0.6, 1.4], gamma: [0.7, 1.5]}
+  viewpoint: {rotate_deg: 15, translate_frac: 0.05, scale: [0.9, 1.1]}
+  seed: 123
+
+system:                                   # Phase II
+  method: patchcore
+  k: 10
+  review_fpr: 0.10                        # score above tau(0.10) -> at least REVIEW
+  fail_fpr: 0.05                          # score above tau(0.05) -> FAIL
+  artifacts_dir: phase2/artifacts_local
+  audit_log: results_local/audit_log.csv
+  results_dir: results_local/phase2       # Phase II evaluation outputs
+
+runtime:
+  results_dir: results_local             # Phase I outputs (CSV / JSON / figures)
+  device: cpu                             # auto | cpu | cuda
+  batch_size: 16
+  num_workers: 0                          # DataLoader workers crash inside Jupyter on macOS
